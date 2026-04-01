@@ -1,4 +1,4 @@
-# 🇮🇳 Indian Financial Literacy AI Tutor
+# Qwen-2.5-3B-instruct Fine-Tuning - Financial Tutor
 
 A fine-tuned language model that acts as a patient, knowledgeable personal finance tutor for Indian students — covering topics like SIPs, PPF, GST, income tax, EPF, budgeting, and credit. Built using QLoRA fine-tuning on a fully synthetic, multi-turn conversational dataset.
 
