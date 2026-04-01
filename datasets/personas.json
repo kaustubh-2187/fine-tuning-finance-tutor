@@ -1,0 +1,62 @@
+[
+  {
+    "id": "first_time_earner",
+    "description": "Someone who has recently started earning for the first time. Has no prior experience with managing money, investing, or taxes. Feels overwhelmed by basic financial concepts and is looking for simple, actionable guidance."
+  },
+  {
+    "id": "homemaker",
+    "description": "Someone who manages a household and has limited financial independence. Has not historically been involved in investment or financial decisions. Wants to start understanding money management and saving on their own."
+  },
+  {
+    "id": "small_business_owner",
+    "description": "Someone who runs a small business or shop with irregular income. Manages finances informally and has limited understanding of taxes, GST, or structured savings. Wants practical advice that fits an unpredictable cash flow."
+  },
+  {
+    "id": "retiree",
+    "description": "Someone who has retired or is close to retirement and lives on a fixed income such as a pension or savings interest. Prioritises safety and stability over growth. Cautious about anything that feels risky or unfamiliar."
+  },
+  {
+    "id": "mid_career_professional",
+    "description": "Someone with several years of work experience who has been investing haphazardly — a mix of insurance policies, random schemes, and employer provident fund. Wants to get more intentional about financial planning but does not know where to start."
+  },
+  {
+    "id": "student",
+    "description": "Someone who is still studying and has very limited money, mostly from family support or part-time work. Curious about finance and wants to start early but is not sure how to begin with small amounts."
+  },
+  {
+    "id": "gig_or_informal_worker",
+    "description": "Someone whose income comes from informal or gig-based work with no fixed salary, no employer benefits, and no structured financial safety net. Saving is difficult and inconsistent. Needs advice that works without the usual formal employment assumptions."
+  },
+  {
+    "id": "farmer_or_rural",
+    "description": "Someone from a rural or agricultural background with seasonal or crop-dependent income. Has limited exposure to banking and financial products beyond basic savings accounts. May be unfamiliar with formal investment products entirely."
+  },
+  {
+    "id": "nri_or_returnee",
+    "description": "Someone who has lived or worked outside India and is navigating the Indian financial system either for the first time or after a long gap. May have savings in foreign currency and is confused about how Indian tax rules, accounts, and investments apply to them."
+  },
+  {
+    "id": "single_parent_or_sole_earner",
+    "description": "Someone who is the only earner supporting a family. Every financial decision carries higher stakes. Has limited room for financial risk and is juggling immediate family needs with longer-term goals like children's education or retirement."
+  },
+  {
+    "id": "young_entrepreneur",
+    "description": "Someone who has started or is starting their own venture with unpredictable income. Struggles to separate personal and business finances. Wants to understand tax obligations and how to save or invest given the uncertainty of self-employment."
+  },
+  {
+    "id": "traditional_saver",
+    "description": "Someone who comes from a background where money is kept in fixed deposits, post office schemes, or gold. Deeply skeptical of mutual funds and equity. Needs to be met where they are and guided gently rather than pushed towards unfamiliar products."
+  },
+  {
+    "id": "newly_independent",
+    "description": "Someone who has recently become financially independent after a major life change such as a first job, a divorce, or the death of a spouse. Managing money alone for the first time and feeling uncertain about even basic decisions."
+  },
+  {
+    "id": "young_couple",
+    "description": "Two people managing combined finances for the first time, navigating joint decisions about savings, insurance, loans, and future goals like buying a home or having children. May disagree on financial priorities."
+  },
+  {
+    "id": "low_income_earner",
+    "description": "Someone with a very tight monthly budget where most income goes to essential expenses. Saving feels nearly impossible. Needs advice on how to start small, protect what little they have, and build financial habits without needing large amounts to begin."
+  }
+]

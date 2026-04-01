@@ -1,0 +1,24 @@
+# Dataset Generation
+openai
+pydantic
+python-dotenv
+tqdm
+
+# Data Processing
+pandas
+numpy
+datasets
+
+# Training
+# torch==2.3.0
+transformers
+trl
+peft
+bitsandbytes
+accelerate
+scipy
+jinja2
+matplotlib
+
+# HuggingFace
+huggingface_hub
