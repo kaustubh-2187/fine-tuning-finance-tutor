@@ -16,36 +16,6 @@ Most financial literacy resources in India are either too technical or too gener
 
 ---
 
-## Project Structure
-
-```
-AI-Tutor/
-│
-├── generate_dataset.py          # Synthetic dataset generation script
-│
-├── datasets/
-│   ├── indian_finance_tutor_dataset.jsonl   # Final training dataset (1,000+ conversations)
-│   ├── personas.json                        # Student persona definitions
-│   └── scenarios.json                       # Topic scenarios per category
-│
-├── notebooks/
-│   ├── qwen-training-for-ai-tutor.ipynb     # QLoRA fine-tuning notebook (Kaggle/Colab)
-│   └── qwen-inference-for-ai-tutor.ipynb    # Inference and testing notebook
-│
-├── evaluation/
-│   ├── eval_questions.json                  # 50 evaluation questions (single + multi-turn)
-│   ├── evaluate.py                          # Async LLM-as-Judge evaluation script
-│   ├── prompts.py                           # Judge system and user prompt templates
-│   ├── evaluation_notebook.ipynb            # Evaluation notebook (Kaggle)
-│   ├── base_model_ft_model_responses.csv    # Side-by-side model responses
-│   ├── evaluation_report.txt                # Full evaluation report
-│   └── evaluation_chart.png                 # Results bar chart
-│
-└── requirements.txt
-```
-
----
-
 ## Dataset Generation
 
 The synthetic dataset was generated using `gpt-4o-mini` via OpenAI's structured outputs API. Each conversation was constructed along three axes of variation:
